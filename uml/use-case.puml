@@ -1,0 +1,22 @@
+@startuml
+left to right direction
+actor "Пользователь" as U
+actor "Библиотекарь" as L
+rectangle "Цифровая библиотека" {
+usecase "Войти" as A
+usecase "Просмотреть каталог" as B
+usecase "Взять книгу" as C
+usecase "Забронировать книгу" as D
+usecase "Просмотреть свои книги" as E
+usecase "Управлять каталогом" as F
+usecase "Оформить выдачу и возврат" as G
+}
+U -- A
+U -- B
+U -- C
+U -- D
+U -- E
+L -- A
+L -- F
+L -- G
+@enduml
